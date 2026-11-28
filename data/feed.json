@@ -1,7 +1,7 @@
 {
   "meta": {
     "titre": "Sabatier Formation — Intelligence métier",
-    "derniere_maj": "2026-11-25",
+    "derniere_maj": "2026-11-28",
     "agents": {
       "veille-reglementaire": {
         "num": 1,
@@ -9043,6 +9043,91 @@
       "source_label": "Cercle de l'Épargne (données Caisse des dépôts) — 24/11/2026",
       "source_url": "https://cercledelepargne.com/livre-a-une-huitieme-decollecte-en-2026",
       "fichier": "Base_de_connaissances/11_Editorial/2026-11-25_PostLinkedIn_Livret-A-decollecte-epargne-de-precaution.md"
+    },
+    {
+      "id": "regl-20261128-01",
+      "agent": "veille-reglementaire",
+      "date": "2026-11-25",
+      "ajout": "2026-11-28",
+      "titre": "PLF 2027 — le Sénat abaisse l'abattement assurance vie de l'art. 990 I CGI de 152 500 € à 100 000 € par bénéficiaire (primes versées dès le 01/01/2027) — vote non définitif",
+      "resume": "Le 25/11/2026 (scrutin n° 170, 178 voix contre 166), le Sénat a adopté les amendements identiques I-538 rect. (Delcros) et I-1048 rect. (Blanc), contre l'avis de la commission et du gouvernement : abattement 990 I ramené à 100 000 € pour les primes versées à partir du 01/01/2027 avant 70 ans ; taux 20 % / 31,25 % inchangés ; conjoint/Pacs exonéré. Non définitif : seconde délibération possible, vote de l'ensemble le 09/12, puis CMP.",
+      "priorite": "haute",
+      "statut": "Amendement adopté en 1re lecture au Sénat — non définitif (navette, CMP)",
+      "impact": "Fin d'année : sollicitations clients sur les versements avant le 31/12 ; transmission et clauses bénéficiaires à revoir si confirmé",
+      "populations": "Conseillers patrimoniaux, banque privée, CGP, assureurs vie, réseaux bancaires",
+      "besoin_formation": "Fiscalité de la transmission en assurance vie (990 I / 757 B) ; conseiller sans promesse fiscale sur un texte en navette",
+      "opportunite": "Capsule « 990 I : ce qui est voté, ce qui ne l'est pas » + mise à jour des modules transmission",
+      "source_label": "NosParlementaires — 26/11/2026 (à confirmer sur senat.fr, scrutin n° 170)",
+      "source_url": "https://nosparlementaires.fr/actualites/assurance-vie-abattement-100000-euros-senat-budget-2027",
+      "fichier": "Base_de_connaissances/09_Veille/reglementaire/2026-11-28_Veille-reglementaire_Synthese.md"
+    },
+    {
+      "id": "regl-20261128-02",
+      "agent": "veille-reglementaire",
+      "date": "2026-11-26",
+      "ajout": "2026-11-28",
+      "titre": "Cass. 2e civ., 26 nov. 2026 (n° 24-15.597) — en présence d'un courtier, le devoir de conseil pèse sur le courtier, pas sur l'assureur",
+      "resume": "Contrat multirisque pro souscrit via un courtier, refus de garantie pertes d'exploitation (covid). La Cour approuve le rejet de l'action en défaut de conseil contre l'assureur : « à l'égard d'un candidat à l'assurance assisté d'un courtier, le devoir de conseil pèse sur ce dernier ». L'obligation d'information précontractuelle (L. 112-2 C. assur.) reste à la charge de l'assureur. Arrêt « destiné au Bulletin » selon le commentaire.",
+      "priorite": "moyenne",
+      "statut": "Arrêt rendu (rejet) — publication au Bulletin à vérifier",
+      "impact": "Répartition information (assureur) / conseil (distributeur) dans la chaîne de distribution",
+      "populations": "Assureurs IARD et vie, courtiers, bancassurance, conformité distribution",
+      "besoin_formation": "DDA : devoir de conseil vs obligation d'information",
+      "opportunite": "Cas pratique DDA « Qui doit conseiller ? »",
+      "source_label": "Gdroit (commentaire A. Bamdé) — 27/11/2026",
+      "source_url": "https://gdroit.fr/droit-des-assurances/devoir-de-conseil-courtier-assureur-courtier-grossiste-cassation-26-novembre-2026/",
+      "fichier": "Base_de_connaissances/09_Veille/reglementaire/2026-11-28_Veille-reglementaire_Synthese.md"
+    },
+    {
+      "id": "actu-20261128-01",
+      "agent": "actualite-banque-assurance",
+      "date": "2026-11-27",
+      "ajout": "2026-11-28",
+      "titre": "Assurance vie — octobre 2026 : 16,8 Md€ de cotisations (-3 %), collecte nette 4,3 Md€, encours 2 168 Md€ ; 52 Md€ de collecte nette sur dix mois",
+      "resume": "Selon France Assureurs : cotisations 16,8 Md€ (2e meilleur octobre), UC 39 % (-6 % sur un an), prestations 12,5 Md€ (+4 %), collecte nette 4,3 Md€ (5,3 Md€ en octobre 2025). Cumul dix mois : 171 Md€ de cotisations (+6 %), 52 Md€ de collecte nette. Encours 2 168 Md€ (+4,3 %).",
+      "priorite": "moyenne",
+      "statut": "Statistiques publiées",
+      "impact": "Dynamique d'épargne vers l'assurance vie, dans un contexte de décollecte du Livret A et de débat fiscal (990 I)",
+      "populations": "Conseillers épargne, CGP, assureurs vie, bancassurance",
+      "besoin_formation": "Conseil en allocation fonds euros / UC ; argumentaire de fin d'année",
+      "opportunite": "Contexte chiffré pour les modules assurance vie",
+      "source_label": "Gestion de Fortune (données France Assureurs) — 27/11/2026",
+      "source_url": "https://www.gestiondefortune.com/assurance-vie/rubriques-assurance-vie/actualites/13508-assurance-vie-les-cotisations-restent-elevees-mais-la-collecte-nette-recule-en-octobre.html",
+      "fichier": "Base_de_connaissances/09_Veille/actualite/2026-11-28_Brief-actualite.md"
+    },
+    {
+      "id": "actu-20261128-02",
+      "agent": "actualite-banque-assurance",
+      "date": "2026-11-27",
+      "ajout": "2026-11-28",
+      "titre": "Banque Delubac & Cie : intrusion informatique détectée le 20/11, nouvelles difficultés pour l'établissement",
+      "resume": "Selon Revue Banque, la banque (plus de 8 000 clients) a annoncé le 23/11 avoir détecté le 20/11 une intrusion dans ses systèmes. Détails de l'incident non connus. Deuxième incident cyber dans une banque française en un mois après Crédit Mutuel Arkéa.",
+      "priorite": "moyenne",
+      "statut": "Fait rapporté par la presse",
+      "impact": "Gestion d'incident, communication client, risque d'hameçonnage consécutif",
+      "populations": "Banques de détail et privées : conformité, RSSI, conseillers clientèle",
+      "besoin_formation": "DORA : gestion et déclaration d'incident ; sensibilisation fraude post-incident",
+      "opportunite": "Cas d'actualité pour les sensibilisations DORA / cyber",
+      "source_label": "Revue Banque — 27/11/2026",
+      "source_url": "https://www.revue-banque.fr/metiers/banque-de-detail/la-banque-delubac-cie-confrontee-a-de-nouvelles-difficultes-HH27023370",
+      "fichier": "Base_de_connaissances/09_Veille/actualite/2026-11-28_Brief-actualite.md"
+    },
+    {
+      "id": "actu-20261128-03",
+      "agent": "actualite-banque-assurance",
+      "date": "2026-11-24",
+      "ajout": "2026-11-28",
+      "titre": "CCSF : rapport annuel 2026 publié et nouvelles propositions pour protéger les investisseurs en crypto-actifs",
+      "resume": "La Banque de France a annoncé le 24/11/2026 la publication du rapport annuel 2026 du CCSF (« avancées concrètes sur les principaux enjeux de la finance du quotidien »). Revue Banque (24/11) indique que le CCSF formule de nouvelles propositions de protection des investisseurs en crypto-actifs. Contenu détaillé à approfondir.",
+      "priorite": "surveillance",
+      "statut": "Rapport / propositions (non normatif)",
+      "impact": "Engagements de place applicables aux réseaux ; encadrement de la commercialisation crypto",
+      "populations": "Banques de détail, conseillers, conformité",
+      "besoin_formation": "Engagements CCSF ; crypto-actifs et devoir de conseil",
+      "opportunite": "À approfondir pour un point « finance du quotidien 2026 »",
+      "source_label": "Banque de France — communiqué 24/11/2026",
+      "source_url": "https://www.banque-france.fr/fr/communiques-de-presse/le-ccsf-publie-son-rapport-annuel-2026-des-avancees-concretes-sur-les-principaux-enjeux-de-la",
+      "fichier": "Base_de_connaissances/09_Veille/actualite/2026-11-28_Brief-actualite.md"
     }
   ]
 }
