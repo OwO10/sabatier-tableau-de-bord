@@ -9196,6 +9196,23 @@
    "source_label": "Next.ink — 18/11/2026",
    "source_url": "https://next.ink/268231/la-cnil-sanctionne-macif-vie-a-hauteur-de-5-millions-deuros-pour-des-mots-de-passe-en-clair/",
    "fichier": "Base_de_connaissances/09_Veille/actualite/2026-11-29_Brief-actualite.md"
+  },
+  {
+   "id": "editorial-20261129-01",
+   "agent": "editorial",
+   "date": "2026-11-29",
+   "ajout": "2026-11-29",
+   "titre": "Post LinkedIn — Un identifiant partagé par huit personnes : la protection des données se joue dans les gestes quotidiens (CNIL, Macif Vie, 5 M€) (brouillon à valider)",
+   "resume": "Brouillon de post à partir de la sanction CNIL du 12/11/2026 publiée le 18/11 (Macif Vie, 5 M€ : mots de passe en clair, compte générique partagé sans traçabilité, conservation excessive). Angle : au-delà de la DSI, les manquements relèvent aussi des habitudes de travail (partage d'accès, durées de conservation) ; question aux réseaux sur la traçabilité des accès.",
+   "priorite": "moyenne",
+   "statut": "Brouillon à valider — sanction prononcée et publiée (18/11/2026)",
+   "impact": "Prise de parole sur la protection des données clients en banque et assurance vie",
+   "populations": "Réseau LinkedIn : directions conformité, DPO, directions réseau, assureurs vie, bancassurance, formation",
+   "besoin_formation": "Sensibilisation RGPD et sécurité des données au poste de travail",
+   "opportunite": "Support d'appel pour la capsule « RGPD au quotidien : ce que la sanction Macif Vie change pour les collaborateurs »",
+   "source_label": "Next.ink — 18/11/2026",
+   "source_url": "https://next.ink/268231/la-cnil-sanctionne-macif-vie-a-hauteur-de-5-millions-deuros-pour-des-mots-de-passe-en-clair/",
+   "fichier": "Base_de_connaissances/11_Editorial/2026-11-29_PostLinkedIn_Macif-Vie-CNIL-compte-partage.md"
   }
  ]
 }
