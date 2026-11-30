@@ -52,6 +52,23 @@
   },
   "items": [
     {
+      "id": "editorial-20261130-01",
+      "agent": "editorial",
+      "date": "2026-11-30",
+      "ajout": "2026-11-30",
+      "titre": "Post LinkedIn — On peut déléguer la vigilance, pas la responsabilité (consultation AMLA sur la tierce introduction et l'externalisation, 26/11/2026) (brouillon à valider)",
+      "resume": "Brouillon de post à partir de la consultation AMLA du 26/11/2026 (projet d'orientations sur le recours à des tiers en LCB-FT, audition publique le 10/02/2027). Angle : assureurs vie, banques et CGP introducteurs doivent pouvoir prouver ce qu'ils ont vérifié chez le tiers ; la qualité du dossier transmis devient aussi un argument commercial.",
+      "priorite": "moyenne",
+      "statut": "Brouillon à valider — texte en consultation (non adopté)",
+      "impact": "Prise de parole LCB-FT sur la tierce introduction avant l'AMLR (07/2027)",
+      "populations": "Réseau LinkedIn : conformité, partenariats des assureurs vie, banques de détail, CGP et courtiers",
+      "besoin_formation": "Tierce introduction et externalisation LCB-FT",
+      "opportunite": "Support d'appel pour l'atelier « Tierce introduction et externalisation LCB-FT : préparer l'AMLR » (opp-20261130-01)",
+      "source_label": "AMLA — communiqué de presse, 26/11/2026",
+      "source_url": "https://www.amla.europa.eu/press-release-amla-consults-draft-guidelines-reliance-outsourcing-and-third-party-arrangements_en",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-11-30_PostLinkedIn_AMLA-tierce-introduction-responsabilite.md"
+    },
+    {
       "id": "regl-20261130-01",
       "agent": "veille-reglementaire",
       "date": "2026-11-26",
