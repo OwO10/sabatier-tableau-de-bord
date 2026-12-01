@@ -9502,6 +9502,23 @@
       "source_label": "Banque de France — Bulletin 266/1",
       "source_url": "https://www.banque-france.fr/system/files/2026-09/BDF266-1_IA-et-entreprises_web.pdf",
       "fichier": "Base_de_connaissances/09_Veille/ia/2026-12-01_Veille-IA_Cas-usage.md"
+    },
+    {
+      "id": "editorial-20261201-01",
+      "agent": "editorial",
+      "date": "2026-12-01",
+      "ajout": "2026-12-01",
+      "titre": "Post LinkedIn — Épargne réglementée : un produit par catégorie, pas un produit par banque (contrôle des doublons au 1er décembre) (brouillon à valider)",
+      "resume": "Brouillon de post à partir de l'arrêté du 13/11/2026 (JO du 29/11) : contrôle des doublons sur Livret A, LDDS, LEP, Livret jeune, PEL et CEL à l'ouverture, régularisation sous deux mois puis clôture d'office possible ; conformité des banques au 01/07/2027. Angle : un chantier de systèmes qui devient une conversation client en agence.",
+      "priorite": "moyenne",
+      "statut": "Brouillon à valider — arrêté publié au JO (29/11/2026), en vigueur au 01/12/2026",
+      "impact": "Prise de parole sur la relation client en épargne réglementée",
+      "populations": "Réseau LinkedIn : directions réseau et formation des banques de détail, conseillers particuliers, conformité",
+      "besoin_formation": "Règles de détention et discours client en cas de régularisation",
+      "opportunite": "Support d'appel pour la capsule « Doublons d'épargne réglementée : ce que le conseiller doit vérifier et dire »",
+      "source_label": "Var Actu — 01/12/2026",
+      "source_url": "https://www.varactu.fr/livrets-depargne-ce-qui-change-pour-les-epargnants-des-ce-mardi-1er-decembre/",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-01_PostLinkedIn_Epargne-reglementee-doublons-controle.md"
     }
   ]
 }
