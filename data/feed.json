@@ -9587,6 +9587,23 @@
    "source_label": "ZoomInvest (d'après L'Agefi) — 22/11/2026",
    "source_url": "https://zoominvest.fr/actualites/les-cgp-deleguent-davantage-la-gestion-des-portefeuilles/gir34szvq9fwi6hhfoyj0da8",
    "fichier": "Base_de_connaissances/09_Veille/actualite/2026-12-02_Actualite-banque-assurance.md"
+  },
+  {
+   "id": "editorial-20261202-01",
+   "agent": "editorial",
+   "date": "2026-12-02",
+   "ajout": "2026-12-02",
+   "titre": "Post LinkedIn — Quand un algorithme refuse un client, c'est toujours l'assureur qui répond (EIOPA, principes pour un usage responsable des données, 24/11/2026) (brouillon à valider)",
+   "resume": "Brouillon de post à partir du rapport du groupe consultatif d'experts de l'EIOPA (24/11/2026) : cinq principes pour un usage responsable des données en assurance, et un rappel : l'assureur reste responsable de ses décisions d'acceptation et de sinistres, même via un prestataire ou l'IA. Angle : l'explicabilité se joue aussi au guichet et au téléphone, pas seulement chez les data scientists.",
+   "priorite": "moyenne",
+   "statut": "Brouillon à valider — rapport d'experts EIOPA, recommandations non contraignantes",
+   "impact": "Prise de parole sur la gouvernance des données et de l'IA en assurance",
+   "populations": "Réseau LinkedIn : directions souscription, sinistres, conformité et formation des assureurs vie & IARD",
+   "besoin_formation": "Expliquer une décision automatisée au client ; repérer et remonter un résultat contestable",
+   "opportunite": "Support d'appel pour le module « Données, IA et équité en assurance : ce que le superviseur regardera » (regl-20261202-01)",
+   "source_label": "EIOPA — 24/11/2026",
+   "source_url": "https://www.eiopa.europa.eu/eiopas-consultative-expert-group-data-use-puts-forward-key-principles-responsible-data-use-insurance-2026-11-24_en",
+   "fichier": "Base_de_connaissances/11_Editorial/2026-12-02_PostLinkedIn_EIOPA-donnees-responsabilite-assureur.md"
   }
  ]
 }
