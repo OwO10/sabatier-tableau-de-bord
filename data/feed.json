@@ -52,6 +52,23 @@
   },
   "items": [
     {
+      "id": "editorial-20261203-01",
+      "agent": "editorial",
+      "date": "2026-12-03",
+      "ajout": "2026-12-03",
+      "titre": "Post LinkedIn — Un bonus de rendement ne remplace pas un conseil (mise en garde ACPR sur les fonds euros bonifiés)",
+      "resume": "Brouillon de post : l'ACPR rappelle que les bonus de fonds euros conditionnés aux UC ne doivent pas altérer la qualité du conseil, à quelques semaines des offres commerciales de janvier. Angle Sabatier : partir du besoin, vérifier la part d'UC exigée, tracer le raisonnement, savoir dire non à un bonus.",
+      "priorite": "moyenne",
+      "statut": "Brouillon à valider — prise de position ACPR, pas de nouveau texte contraignant",
+      "impact": "Contenu de marque sur le devoir de conseil en assurance vie",
+      "populations": "Réseau LinkedIn : directions conformité, réseaux bancassurance, CGP",
+      "besoin_formation": "Devoir de conseil DDA et offres de bonus fonds euros",
+      "opportunite": "Support d'appel pour la classe virtuelle « Bonus fonds euros 2027 »",
+      "source_label": "Boursorama — 03/12/2026",
+      "source_url": "https://www.boursorama.com/actualite-economique/actualites/assurance-vie-des-pratiques-commerciales-agressives-qui-incitent-les-epargnants-a-prendre-davantage-de-risques-denoncees-par-le-superviseur-2e23e432d9ca0e0aff7c491dedae6b01",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-03_PostLinkedIn_Bonus-fonds-euros-conseil-ACPR.md"
+    },
+    {
       "id": "regl-20261203-01",
       "agent": "veille-reglementaire",
       "date": "2026-12-03",
