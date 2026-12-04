@@ -9757,6 +9757,23 @@
       "source_label": "FranceTransactions — 02/12/2026",
       "source_url": "https://www.francetransactions.com/actus/assurancevie/private-equity-avenir-territoires.html",
       "fichier": "Base_de_connaissances/09_Veille/actualite/2026-12-04_Brief-actualite.md"
+    },
+    {
+      "id": "editorial-20261204-01",
+      "agent": "editorial",
+      "date": "2026-12-04",
+      "ajout": "2026-12-04",
+      "titre": "Post LinkedIn — Vos clients ont déjà des cryptos : le savez-vous ? (enquête AMF, 12 % de détenteurs)",
+      "resume": "Brouillon de post à valider. Il part de l'enquête AMF du 02/12/2026 (12 % de détenteurs, 8 891 € en moyenne, 24 % des détenteurs victimes d'arnaque) pour rappeler qu'il faut intégrer les crypto-actifs dans la découverte client, le profil de risque et la prévention de la fraude.",
+      "priorite": "moyenne",
+      "statut": "Brouillon à valider (étude AMF, sans nouveau texte)",
+      "impact": "Contenu de marque : conseil et protection du client face aux crypto-actifs.",
+      "populations": "Conseillers bancaires, CGP, banque privée, conformité",
+      "besoin_formation": "Crypto-actifs : découverte client, MiCA, détection des arnaques",
+      "opportunite": "Relais du module « Le client qui investit en cryptos »",
+      "source_label": "AMF — communiqué, 02/12/2026",
+      "source_url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/les-crypto-actifs-un-investissement-de-plus-en-plus-present-dans-le-portefeuille-des-francais",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-04_PostLinkedIn_Crypto-actifs-clients-conseil-AMF.md"
     }
   ]
 }
