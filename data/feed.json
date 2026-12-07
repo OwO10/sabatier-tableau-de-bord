@@ -9859,6 +9859,23 @@
    "source_label": "AMF — actualité du 04/12/2026",
    "source_url": "https://www.amf-france.org/fr/actualites-publications/actualites/resilience-cyber-lamf-appelle-les-acteurs-financiers-sous-sa-supervision-accelerer-leur-transition",
    "fichier": "Base_de_connaissances/09_Veille/opportunites/2026-12-07_Opportunites.md"
+  },
+  {
+   "id": "editorial-20261207-01",
+   "agent": "editorial",
+   "date": "2026-12-07",
+   "ajout": "2026-12-07",
+   "titre": "Post LinkedIn — Le post-quantique entre au comité de direction (appel de l'AMF du 04/12)",
+   "resume": "Brouillon de post à valider. Il part de l'appel de l'AMF du 04/12/2026 (priorité haute à la cryptographie post-quantique, avis ANSSI, DORA art. 6 §4 RD 2024/1774) et du constat EBA (99 % des banques utilisent l'IA) pour inviter dirigeants et fonctions de contrôle à inventorier le chiffrement, y compris chez les prestataires, et à budgéter un plan aligné sur 2030.",
+   "priorite": "moyenne",
+   "statut": "Brouillon à valider (communiqué AMF, sans nouvelle obligation)",
+   "impact": "Contenu de marque : cyber-résilience et gouvernance DORA.",
+   "populations": "Dirigeants, RSSI/DSI, conformité, contrôle interne (banques, assureurs, sociétés de gestion)",
+   "besoin_formation": "DORA appliqué : prestataires TIC, cryptographie post-quantique",
+   "opportunite": "Relais de l'atelier « Cyber-résilience 2027 » (opp-20261207-01)",
+   "source_label": "AMF — actualité du 04/12/2026",
+   "source_url": "https://www.amf-france.org/fr/actualites-publications/actualites/resilience-cyber-lamf-appelle-les-acteurs-financiers-sous-sa-supervision-accelerer-leur-transition",
+   "fichier": "Base_de_connaissances/11_Editorial/2026-12-07_PostLinkedIn_Post-quantique-gouvernance-AMF.md"
   }
  ]
 }
