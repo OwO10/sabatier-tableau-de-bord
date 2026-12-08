@@ -52,6 +52,23 @@
   },
   "items": [
     {
+      "id": "editorial-20261208-01",
+      "agent": "editorial",
+      "date": "2026-12-08",
+      "ajout": "2026-12-08",
+      "titre": "Post LinkedIn — Un Français sur cinq victime d'une arnaque au placement : le conseiller, premier rempart (baromètre AMF 2026, PSR)",
+      "resume": "Brouillon de post à valider. Il part du baromètre AMF 2026 (21 % des Français se disent victimes d'une escroquerie au placement, contre 16 % en 2025 ; 50 % des victimes ont moins de 35 ans) et du PSR (vote ECON du 01/12, plénière prévue le 14/12, non adopté) qui ne couvre pas les arnaques à l'investissement, pour rappeler que la prévention se joue avant le virement, dans l'échange avec le conseiller.",
+      "priorite": "moyenne",
+      "statut": "Brouillon à valider (baromètre AMF ; PSR non encore adopté)",
+      "impact": "Contenu de marque : prévention de la fraude et rôle du conseiller.",
+      "populations": "Conseillers bancaires particuliers, CGP, conseillers épargne et assurance vie, services fraude",
+      "besoin_formation": "Repérer et désamorcer une arnaque au placement ; PSR et fraude",
+      "opportunite": "Relais d'une capsule anti-arnaques pour réseaux et CGP (cf. regl-20261208-02)",
+      "source_label": "Boursorama / AFP — 08/12/2026 (Baromètre AMF 2026)",
+      "source_url": "https://www.boursorama.com/actualite-economique/actualites/arnaques-financieres-l-amf-alerte-sur-une-aggravation-inedite-en-france-en-2026-7c9a7552a2dae975c4bb4d80d750702c",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-08_PostLinkedIn_Arnaques-placement-conseiller-premier-rempart.md"
+    },
+    {
       "id": "regl-20261208-01",
       "agent": "veille-reglementaire",
       "date": "2026-12-01",
