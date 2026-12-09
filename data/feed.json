@@ -52,6 +52,23 @@
   },
   "items": [
     {
+      "id": "editorial-20261209-01",
+      "agent": "editorial",
+      "date": "2026-12-09",
+      "ajout": "2026-12-09",
+      "titre": "Post LinkedIn — Catastrophes naturelles : ce que l'assuré croit couvert n'est pas toujours ce qui l'est (consultation EIOPA P.L.A.I.N.) (brouillon à valider)",
+      "resume": "Brouillon de post LinkedIn à partir de la consultation EIOPA du 04/12/2026 sur des définitions communes des catastrophes naturelles (écart de perception, exclusions peu lisibles) et de l'offre prévention BPCE/FlowStop du 08/12. Angle : le conseiller doit expliquer une garantie climatique en trois temps (couvert / exclu / prévention). Statut des textes précisé (consultation non contraignante).",
+      "priorite": "moyenne",
+      "statut": "Brouillon — relecture humaine requise avant publication",
+      "impact": "Positionnement de Sabatier sur le devoir de conseil IARD et la prévention climatique.",
+      "populations": "Dirigeants et responsables formation des banques, bancassureurs, assureurs IARD, courtiers",
+      "besoin_formation": "Module « expliquer une garantie catastrophe naturelle : périls, seuils, exclusions, prévention »",
+      "opportunite": "Capsule IARD climat pour réseaux bancassureurs",
+      "source_label": "EIOPA (04/12/2026) ; MoneyVox (08/12/2026)",
+      "source_url": "https://www.eiopa.europa.eu/eiopa-invites-stakeholders-consider-merits-and-limitations-common-natural-catastrophe-definitions-2026-12-04_en",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-09_PostLinkedIn_CatNat-ce-que-l-assure-croit-couvert.md"
+    },
+    {
       "id": "regl-20261209-01",
       "agent": "veille-reglementaire",
       "date": "2026-12-08",
