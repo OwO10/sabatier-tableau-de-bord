@@ -52,6 +52,23 @@
   },
   "items": [
     {
+      "id": "editorial-20261210-01",
+      "agent": "editorial",
+      "date": "2026-12-10",
+      "ajout": "2026-12-10",
+      "titre": "Post LinkedIn — Une alerte n'est pas un soupçon : ce que change la FAQ ACPR-Tracfin pour vos équipes (brouillon à valider)",
+      "resume": "Brouillon de post LinkedIn à partir de la FAQ ACPR-Tracfin « De l'alerte au soupçon » du 02/12/2026 (≈280 000 déclarations en 2025, +32 %). Angle : déclarer mieux, pas moins ; le soupçon se construit et se documente. Repères clés des huit situations, statut précisé (FAQ non normative).",
+      "priorite": "moyenne",
+      "statut": "Brouillon — relecture humaine requise avant publication",
+      "impact": "Positionnement de Sabatier sur la LCB-FT opérationnelle (qualification des alertes, traçabilité des décisions).",
+      "populations": "Responsables conformité / LCB-FT, directions réseaux, responsables formation banques et assureurs vie",
+      "besoin_formation": "Atelier « De l'alerte au soupçon » : qualifier, analyser, documenter",
+      "opportunite": "Atelier cas pratiques des 8 situations ACPR-Tracfin",
+      "source_label": "ACPR / Tracfin (02/12/2026)",
+      "source_url": "https://www.economie.gouv.fr/node/3243257",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-10_PostLinkedIn_Alerte-n-est-pas-soupcon-FAQ-ACPR-Tracfin.md"
+    },
+    {
       "id": "regl-20261210-01",
       "agent": "veille-reglementaire",
       "date": "2026-12-02",
