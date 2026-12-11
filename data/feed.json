@@ -10267,6 +10267,23 @@
       "source_label": "MoneyVox, 11/12/2026",
       "source_url": "https://www.moneyvox.fr/banque/actualites/111578/credit-epargne-bourse-ce-que-bnp-paribas-et-hello-bank-preparent-pour-2027",
       "fichier": "Base_de_connaissances/09_Veille/actualite/2026-12-11_Brief-actualite.md"
+    },
+    {
+      "id": "editorial-20261211-01",
+      "agent": "editorial",
+      "date": "2026-12-11",
+      "ajout": "2026-12-11",
+      "titre": "Post LinkedIn — Rétrocessions : la preuve du service rendu devient un flux, plus un argument (doctrine AMF, application 2027-2029)",
+      "resume": "Brouillon de post à valider. Il part de la doctrine AMF actualisée sur les rétrocessions (justificatifs périodiques, modèle pour les CIF, restitution intégrale en mandat et conseil indépendant, calendrier juillet 2027-2029) pour inviter CGP et réseaux distributeurs à cartographier les services rendus, aligner les conventions et former les conseillers à documenter le suivi.",
+      "priorite": "moyenne",
+      "statut": "Brouillon à valider (doctrine AMF mise à jour, application progressive 2027-2029)",
+      "impact": "Contenu de marque : conformité de la rémunération des distributeurs.",
+      "populations": "CGP/CIF, réseaux bancaires, sociétés de gestion, conformité",
+      "besoin_formation": "Documenter l'amélioration du service ; conventions de distribution",
+      "opportunite": "Relais du module « Rétrocessions 2027-2029 : prouver le service rendu » (regl-20261211-01)",
+      "source_label": "Zoom Invest, 10/12/2026 (doctrine AMF)",
+      "source_url": "https://zoominvest.fr/actualites/lamf-renforce-les-exigences-de-transparence-et-de-justification-concernant-les-r/jijps3ylryowagv04wpjlt1m",
+      "fichier": "Base_de_connaissances/11_Editorial/2026-12-11_PostLinkedIn_Retrocessions-prouver-le-service-rendu.md"
     }
   ]
 }
