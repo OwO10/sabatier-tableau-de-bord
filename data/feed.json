@@ -1,7 +1,7 @@
 {
   "meta": {
     "titre": "Sabatier Formation — Intelligence métier",
-    "derniere_maj": "2026-12-10",
+    "derniere_maj": "2026-12-11",
     "agents": {
       "veille-reglementaire": {
         "num": 1,
@@ -10182,6 +10182,91 @@
       "source_label": "AMF — actualité du 04/12/2026",
       "source_url": "https://www.amf-france.org/fr/actualites-publications/actualites/resilience-cyber-lamf-appelle-les-acteurs-financiers-sous-sa-supervision-accelerer-leur-transition",
       "fichier": "Base_de_connaissances/11_Editorial/2026-12-07_PostLinkedIn_Post-quantique-gouvernance-AMF.md"
+    },
+    {
+      "id": "regl-20261211-01",
+      "agent": "veille-reglementaire",
+      "date": "2026-12-09",
+      "ajout": "2026-12-11",
+      "titre": "AMF — doctrine actualisée sur les rétrocessions : justificatifs périodiques de l'amélioration du service, modèle pour les CIF, application progressive de juillet 2027 à 2029",
+      "resume": "L'AMF a actualisé sa doctrine sur les rétrocessions versées par les sociétés de gestion aux distributeurs. Les SGP doivent préciser les prospectus et organiser une remontée périodique de justificatifs de l'amélioration du service, sur toute la durée de perception ; l'AMF propose un modèle pour les CIF ; restitution intégrale en gestion sous mandat et conseil indépendant. Calendrier : fonds et conventions nouveaux dès le 1er juillet 2027, fonds existants début 2028, anciennes conventions début 2029, contrôles dès janvier 2028. (Fait rapporté par Zoom Invest ; texte officiel à consulter.)",
+      "priorite": "haute",
+      "statut": "Doctrine AMF mise à jour (déc. 2026) — application progressive 2027-2029",
+      "impact": "Fin de l'incertitude post-sanctions (Altaroc, Uzès, Auris) : la preuve du service rendu devient un flux documentaire régulier producteurs-distributeurs.",
+      "populations": "CGP/CIF, réseaux bancaires distributeurs d'OPC, plateformes, sociétés de gestion, conformité",
+      "besoin_formation": "Justifier l'amélioration du service ; conventions de distribution ; dossier client ; restitution intégrale",
+      "opportunite": "Module « Rétrocessions 2027-2029 : prouver le service rendu » (CGP, réseaux, SGP)",
+      "source_label": "Zoom Invest, 10/12/2026 (doctrine AMF)",
+      "source_url": "https://zoominvest.fr/actualites/lamf-renforce-les-exigences-de-transparence-et-de-justification-concernant-les-r/jijps3ylryowagv04wpjlt1m",
+      "fichier": "Base_de_connaissances/09_Veille/reglementaire/2026-12-11_Veille-reglementaire_Synthese.md"
+    },
+    {
+      "id": "regl-20261211-02",
+      "agent": "veille-reglementaire",
+      "date": "2026-12-08",
+      "ajout": "2026-12-11",
+      "titre": "AMF — Seven At Home : 4 mises en examen après signalement de l'AMF (offres obligataires immobilières non régulées, plus de 35 M€ collectés)",
+      "resume": "Signalé par l'AMF au Parquet de Valence le 6 mai 2026, le groupe Seven At Home (non régulé) proposait des emprunts obligataires à rendement très attractif, principalement dans l'immobilier ; plus de 35 M€ auraient été collectés. Information judiciaire ouverte en août (JIRS de Lyon) ; quatre mises en examen pour escroquerie et blanchiment en bande organisée et association de malfaiteurs. Procédure en cours.",
+      "priorite": "moyenne",
+      "statut": "Procédure judiciaire en cours (présomption d'innocence)",
+      "impact": "Cas concret d'arnaque au placement immobilier/obligataire, exploitable en formation.",
+      "populations": "Conseillers bancaires, CGP, conformité, service clients",
+      "besoin_formation": "Détecter les offres de placement atypiques ; exercice illégal du CIF ; vigilance client",
+      "opportunite": "Cas pratique « arnaque au placement immobilier » dans les modules protection de la clientèle",
+      "source_label": "AMF, communiqué du 08/12/2026",
+      "source_url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/protection-des-investisseurs-plusieurs-mises-en-examen-la-suite-dun-signalement-de-lamf",
+      "fichier": "Base_de_connaissances/09_Veille/reglementaire/2026-12-11_Veille-reglementaire_Synthese.md"
+    },
+    {
+      "id": "regl-20261211-03",
+      "agent": "veille-reglementaire",
+      "date": "2026-12-10",
+      "ajout": "2026-12-11",
+      "titre": "AMF — doctrine OPCVM : certificats « Delta One » sur matières premières, crypto-actifs et actifs privés admis sous plafond de 10 %",
+      "resume": "Après consultation (été 2026), l'AMF précise les conditions d'éligibilité à l'actif des OPCVM et FIVG de certificats adossés à des matières premières (hors agricoles), crypto-actifs ou actifs privés : 10 % de l'actif net pour les crypto-actifs, 10 % en agrégé pour matières premières et actifs privés, avec exigences de liquidité et d'information. Date d'application non précisée.",
+      "priorite": "surveillance",
+      "statut": "Doctrine AMF mise à jour (DOC-2011-25, DOC-2011-05)",
+      "impact": "Nouvelles expositions indirectes possibles dans les fonds grand public.",
+      "populations": "Gestion d'actifs, distributeurs, CGP, conseillers épargne",
+      "besoin_formation": "Expliquer ces sous-jacents et leurs risques",
+      "opportunite": "Capsule « nouveaux sous-jacents dans les OPCVM »",
+      "source_label": "AMF, communiqué du 10/12/2026",
+      "source_url": "https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/gestion-dactifs-lamf-poursuit-ses-initiatives-pour-renforcer-la-competitivite-de-la-place-financiere",
+      "fichier": "Base_de_connaissances/09_Veille/reglementaire/2026-12-11_Veille-reglementaire_Synthese.md"
+    },
+    {
+      "id": "actu-20261211-01",
+      "agent": "actualite-banque-assurance",
+      "date": "2026-12-05",
+      "ajout": "2026-12-11",
+      "titre": "Crédit immobilier — 3,66 % en novembre selon Crédit Logement/CSA (3,16 % en décembre 2025) : la hausse s'accélère, durée record de 256 mois",
+      "resume": "Le taux moyen hors assurance atteint 3,66 % en novembre 2026 (environ 3,5 % en octobre). Durée moyenne record de 256 mois ; montant des crédits accordés -5,6 % sur douze mois ; nombre de prêts sur onze mois inférieur de 30,7 % à la moyenne 2016-2019.",
+      "priorite": "haute",
+      "statut": "Statistique de marché (Observatoire Crédit Logement/CSA)",
+      "impact": "Retour des objections de solvabilité et d'usure en agence.",
+      "populations": "Conseillers crédit immobilier, IOBSP/courtiers, directeurs d'agence",
+      "besoin_formation": "Argumentation crédit en contexte de hausse des taux ; assurance emprunteur ; solvabilité HCSF",
+      "opportunite": "Atelier « Vendre le crédit immobilier quand les taux remontent »",
+      "source_label": "MySweetimmo, 05/12/2026 (Observatoire Crédit Logement/CSA)",
+      "source_url": "https://www.mysweetimmo.com/2026/12/05/taux-de-credit-immobilier-le-taux-moyen-grimpe-a-366-en-novembre-selon-credit-logement/",
+      "fichier": "Base_de_connaissances/09_Veille/actualite/2026-12-11_Brief-actualite.md"
+    },
+    {
+      "id": "actu-20261211-02",
+      "agent": "actualite-banque-assurance",
+      "date": "2026-12-11",
+      "ajout": "2026-12-11",
+      "titre": "BNP Paribas / Hello bank! — feuille de route 2027 : ~1 500 agences sans objectif de fermeture, private assets en assurance vie et mandat PEA début 2027, crédit dès l'ouverture via l'open banking",
+      "resume": "Entretien d'Alban Marty : réseau d'un peu moins de 1 500 agences sans objectif précis de fermeture ; nouveau parcours Hello bank! depuis le 8 décembre (carte virtuelle en 10 min) ; découvert et crédit conso dès l'ouverture grâce à l'open banking ; supports non cotés en assurance vie et mandat de gestion PEA début 2027 ; assistants IA Telmi et HelloïZ (opposition carte).",
+      "priorite": "moyenne",
+      "statut": "Annonces de la banque (entretien presse)",
+      "impact": "Modèle hybride : conseillers recentrés sur la valeur ajoutée, nouveaux produits non cotés à expliquer.",
+      "populations": "Conseillers clientèle particuliers/patrimoniaux, banque en ligne, managers de réseau",
+      "besoin_formation": "Non coté en assurance vie ; gestion pilotée ; articulation conseiller-assistant IA",
+      "opportunite": "Module « Private assets en assurance vie : expliquer et conseiller »",
+      "source_label": "MoneyVox, 11/12/2026",
+      "source_url": "https://www.moneyvox.fr/banque/actualites/111578/credit-epargne-bourse-ce-que-bnp-paribas-et-hello-bank-preparent-pour-2027",
+      "fichier": "Base_de_connaissances/09_Veille/actualite/2026-12-11_Brief-actualite.md"
     }
   ]
 }
